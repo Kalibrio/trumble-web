@@ -388,7 +388,7 @@
         "_doc": "owner ON, Nov 12. Inert until the account values in src/liveops/placeholders/yield.ts are real: max (MAX path, needs MAX_SDK_KEY + MAX units + the Mediation plugin), floors (32), cache (77), banners + collapsible (87/88, need a banner unit), brandAd (89, needs BRAND_AD_*). houseAds.native (85) is live now.",
         "max": true,
         "floors": {
-            "enabled": true
+            "enabled": false
         },
         "cache": {
             "enabled": true
