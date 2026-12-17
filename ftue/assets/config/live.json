@@ -50,7 +50,7 @@
     "streakHeadlineFrom": 3,
     "mosaicHeadlineFrom": 60,
     "dailyHeadlineWithin": 3,
-    "ratingFromLevel": 10,
+    "ratingFromLevel": 15,
     "ratingMaxAsks": 3,
     "ratingGapDays": 30,
     "ratingChain": 3,
