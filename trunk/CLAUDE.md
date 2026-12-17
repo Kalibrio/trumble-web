@@ -1,4 +1,5 @@
-See [../../AGENTS.md](../../AGENTS.md) for the shared repo rules.
+See [../../AGENTS.md](../../AGENTS.md) for the shared repo rules and
+[../../doc/ARCHITECTURE.md](../../doc/ARCHITECTURE.md) for how the parts fit.
 
 Local notes for `app/public/`:
 
@@ -9,3 +10,5 @@ Local notes for `app/public/`:
 - `funnel/`, `landing/`, `level/` are standalone pages served from the site.
 - Large art lives in `assets/`. Check the slim pack report before adding
   heavy files (`npm run build:slim`).
+- Docs: [../../doc/RULES.md](../../doc/RULES.md) (every live.json switch),
+  [../../doc/LIVEOPS.md](../../doc/LIVEOPS.md), [../../doc/BUILD.md](../../doc/BUILD.md).
