@@ -210,7 +210,8 @@
     "scoreRainbow": true,
     "textLight": true,
     "photoTiles": true,
-    "gamesHub": true
+    "gamesHub": true,
+    "accountLink": true
   },
   "session": {
     "_doc": "owner ON, Nov 12: #15 snap a released drag onto the best goal-paying column 1 away (campaign L21+), #13 Endless entry on home from L20, #71 endless revive only near the best or every 3rd death.",
@@ -249,14 +250,12 @@
     "vsEndlessMerge": true,
     "vsEndlessMergeFromLevel": 54,
     "vsEndless2048": true,
-    "vsEndless2048FromLevel": 60,
-    "jam": true,
-    "jamFromLevel": 26
+    "vsEndless2048FromLevel": 60
   },
   "collection": {
-    "hide": { "tiles": ["Woodblock", "Volcanic Forge", "Midnight Masquerade", "Retro Arcade", "Bioluminescent Garden", "Gigaverse Archon", "Paper Pop", "Gigaverse Athena", "Tiny Alchemist", "Block Site", "Chalk Arcade", "Skyline Stack", "Trumble Atelier", "Gigaverse Crusader", "Contour Club", "Balloon Lights", "Cozy Parlour", "Gigaverse Gigus", "Gigaverse Overseer", "Noir", "Gigaverse Summoner", "Glacier Glass", "Celestial Clockwork", "Gigaverse Chobo", "Royal Relics 2", "Red Palace", "Blue Porcelain", "Art Deco", "Lantern", "Indigo Batik", "Cat", "Jade Stage"], "boards": ["Archon", "Athena", "Chobo", "Crusader", "Foxglove", "Gigus", "Overseer", "Summoner", "Woodblock", "Volcanic Forge", "Midnight Masquerade", "Noir", "Blue Porcelain", "Art Deco", "Indigo Batik", "India"] },
-    "_hideDoc": "Owner Nov 29: tile sets deleted from the Collection (owners keep them; boards of the same name stay). Owner Dec 2: the boards of the deleted sets go too (the 8 Gigaverse characters incl. Foxglove + Woodblock, Volcanic Forge, Midnight Masquerade, Noir, Blue Porcelain, Art Deco, Indigo Batik) and India; owners keep them.",
-    "_doc": "playbook #23 (owner ON, Nov 12): the meta audit's price proposal, 1000 -> 600 coins, to close the L24->L35 and L48->L58 unlock gaps. Nothing owned is ever taken back. Playbook #5 (owner Nov 12): Candy Shop tiles UNLOCK BY SHARING (unlock share, CTA from L6; was 1,500 coins at L44): a completed share grants it once per device.",
+    "hide": { "tiles": ["Woodblock", "Volcanic Forge", "Midnight Masquerade", "Retro Arcade", "Bioluminescent Garden", "Gigaverse Archon", "Paper Pop", "Gigaverse Athena", "Tiny Alchemist", "Block Site", "Chalk Arcade", "Skyline Stack", "Trumble Atelier", "Gigaverse Crusader", "Contour Club", "Balloon Lights", "Cozy Parlour", "Gigaverse Gigus", "Gigaverse Overseer", "Noir", "Gigaverse Summoner", "Glacier Glass", "Celestial Clockwork", "Gigaverse Chobo", "Royal Relics 2", "Red Palace", "Blue Porcelain", "Art Deco", "Lantern", "Indigo Batik", "Cat", "Jade Stage"] },
+    "_hideDoc": "Owner Nov 29: tile sets deleted from the Collection (owners keep them; boards of the same name stay).",
+    "_doc": "playbook #23 (owner ON, Nov 12): the meta audit's price proposal, 1000 -> 600 coins, to close the L24->L35 and L48->L58 unlock gaps. Nothing owned is ever taken back. Playbook #5 (owner Nov 12): Candy Shop tiles UNLOCK BY SHARING (unlock share, CTA from L6; was 1,500 coins at L44): a completed share grants it once per device (docs/playbook/growth/NOTES.md).",
     "items": {
       "tiles": { "Sushi Stack": { "price": 600 }, "Brick Wall": { "price": 600 }, "Candy Shop": { "unlock": "share", "level": 6 } },
       "companions": { "bao": { "price": 600 } }
@@ -284,7 +283,7 @@
   "reengage": { "enabled": true, "usual": true, "streak": true, "churn": true, "returnCoins": 50, "softAsk": true, "widget": false, "lapsedIcon": false, "livesFull": true },
   "liveUpdate": { "enabled": true, "rollback": false, "source": "self" },
   "growth": {
-    "_doc": "growth track (playbook pass, Nov 2026): liveops/growthconfig.ts. partners ON (owner, Nov 12): each one inert until its keys exist (doc/ACCOUNTS.md).",
+    "_doc": "growth track (playbook pass, Nov 2026): liveops/growthconfig.ts. partners ON (owner, Nov 12): each one inert until its OWNER-STEPS keys exist.",
     "revenue": {
       "enabled": true,
       "cents": true,
@@ -299,7 +298,7 @@
       }
     },
     "creatives": {
-      "_doc": "growth #2: creative / campaign id (link ?cr= / ?creative= / ?utm_content= / ?utm_campaign= / ?ref=) -> landing: route (next | level:<n> | daily | shop | events | friends | road) or level <n> or mode <route word>, + onboard (relax | addictive | playnow). Applied after the FTUE only, never skips content. The 7 Kalibrio playables: PROVISIONAL picks (closest feel).",
+      "_doc": "growth #2: creative / campaign id (link ?cr= / ?creative= / ?utm_content= / ?utm_campaign= / ?ref=) -> landing: route (next | level:<n> | daily | shop | events | friends | road) or level <n> or mode <route word>, + onboard (relax | addictive | playnow). Applied after the FTUE only, never skips content. The 7 Kalibrio playables: PROVISIONAL picks (closest feel), docs/playbook/growth/NOTES.md.",
       "sunstone": { "route": "next", "onboard": "playnow" },
       "orchardpop": { "route": "next", "onboard": "relax" },
       "lanternpop": { "route": "next", "onboard": "relax" },
