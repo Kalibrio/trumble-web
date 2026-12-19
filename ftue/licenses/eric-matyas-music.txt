@@ -1,0 +1,18 @@
+Music by Eric Matyas - www.soundimage.org
+
+Trumble plays these tracks by Eric Matyas, free to use with attribution under
+Creative Commons Attribution (CC BY 3.0 / CC BY 4.0, per track), credited in
+Settings > Credits. Looping versions, levelled to -15 LUFS-I, renamed in game:
+
+  Gem Trance     "Hypnotic Jewels"           CC BY 3.0   opengameart.org/content/hypnotic-jewels-looping
+  Soft Light     "Light Puzzles 13"          CC BY 3.0   opengameart.org/content/light-puzzles-13-looping
+  Bright Steps   "Puzzle Game 2"             CC BY 3.0   opengameart.org/content/puzzle-game-2
+  Tick Tock      "Puzzle Game 3"             CC BY 3.0   opengameart.org/content/puzzle-game-3
+  Treasure Map   "Of Puzzles and Treasure"   CC BY 4.0   opengameart.org/content/of-puzzles-and-treasure
+  Easy Chill     "Chillin' with My Puzzles"  CC BY 4.0   opengameart.org/content/chillin-with-my-puzzles
+  Frost Bite     "Ice Puzzle"                            soundimage.org/puzzle-music-5
+  Jewel Box      "Of Jewels and Puzzles"                 soundimage.org/puzzle-music-5
+  Sugar Pop      "Crazy Candy Puzzles"                   soundimage.org/puzzle-music-5
+  Mystery Door   "Mysterious Puzzle"                     soundimage.org/puzzle-music
+
+Trumble Classic (the default score) is "Puzzle Tune Looping" by Eric Matyas, www.soundimage.org.
