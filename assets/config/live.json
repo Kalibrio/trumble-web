@@ -11,7 +11,9 @@
             "revive": "ca-app-pub-4589558338811760/4538287364"
         }
     },
-    "feel": {},
+    "feel": {
+        "reactiveMusic": 0
+    },
     "flow": {
         "quickWinFrom": 22,
         "milestoneEvery": 5,
