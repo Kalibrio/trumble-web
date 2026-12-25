@@ -9,7 +9,7 @@
     "when": "automatically when Web Audio cannot carry the live score (no AudioContext features, or audio underruns persist in the lite profile), or on ?dubaiSong=mp3",
     "lastResort": {
       "file": "dubai.mp3",
-      "what": "the ORIGINAL recorded song (scripts/audio/dubai.py, seed 20260921), unchanged; played only if the m4a cannot be decoded",
+      "what": "the ORIGINAL recorded song (scripts/audio/dubai.py, seed 20260921), MP3 at 96 kbps; played only if the m4a cannot be decoded",
       "seed": 20260921
     }
   },
@@ -66,10 +66,10 @@
     }
   ],
   "measurement": {
-    "input_i": "-22.69",
-    "input_tp": "-6.26",
+    "input_i": "-22.89",
+    "input_tp": "-6.44",
     "input_lra": "8.90",
-    "input_thresh": "-32.96",
+    "input_thresh": "-33.17",
     "note": "of the fallback mp3"
   },
   "profiles": {
@@ -138,8 +138,8 @@
     },
     "score": -17.7,
     "scorePeak": -0.8,
-    "mp3": -22.6,
-    "mp3Peak": -6.3,
+    "mp3": -22.8,
+    "mp3Peak": -6.4,
     "mp3TrimDb": 8,
     "scoreLevel1": -18.3,
     "scoreLevel10": -16.8,
