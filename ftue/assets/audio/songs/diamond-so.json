@@ -1,6 +1,6 @@
 {
   "song": "diamond-so",
-  "what": "Original procedural arcade instrumental. Exact authored grid, lossless sample-accurate loop.",
+  "what": "Original procedural arcade instrumental. Exact authored grid, sample-accurate loop (sha256 and levels: the WAV master).",
   "source": "scripts/audio/render-diamond-so.mjs",
   "bpm": 120,
   "beatsPerBar": 4,
