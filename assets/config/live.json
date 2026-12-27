@@ -64,7 +64,8 @@
         "rescueFreeUpTo": 15,
         "modeSnakeChance": 0.34,
         "modeSnakeMaxSkips": 3,
-        "modeSnakeFirstWin": true
+        "modeSnakeFirstWin": true,
+        "autoNextMs": 2000
     },
     "economy": {
         "ads": {
