@@ -438,6 +438,29 @@
         "rollback": false,
         "source": "self"
     },
+    "campaigns": [
+        {
+            "id": "ftue-ad-a",
+            "first": "full-line-block",
+            "platform": "ios",
+            "countries": [
+                "PH"
+            ],
+            "from": "2027-01-04",
+            "to": "2027-01-11",
+            "default": true
+        },
+        {
+            "id": "ftue-ad-b",
+            "platform": "ios",
+            "countries": [
+                "PH"
+            ],
+            "from": "2027-01-13",
+            "to": "2027-01-20",
+            "default": true
+        }
+    ],
     "growth": {
         "_doc": "growth track (playbook pass, Nov 2026): liveops/growthconfig.ts. partners ON (owner, Nov 12): each one inert until its keys exist (doc/ACCOUNTS.md).",
         "revenue": {
